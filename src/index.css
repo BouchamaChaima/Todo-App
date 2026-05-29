@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+#0F172A
+#1E293B
+#7C3AED
+#06B6D4
+#F8FAFC
+*/
+
+body {
+  font-family: sans-serif;
+}
