@@ -8,3 +8,6 @@ A modern and responsive Todo App built with React and Tailwind CSS. Users can ad
   Filter tasks
   Local storage
   Responsive design
+
+  ##Live Demo:
+  [Click Here](https://todo-app-ten-chi-56.vercel.app/)
